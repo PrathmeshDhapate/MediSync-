@@ -1,4 +1,4 @@
-from sqlalchemy import select
+from sqlalchemy import select #Modern select in sqlalchemy
 
 from app.database import SessionLocal
 from app.models import Paper, PaperChunk

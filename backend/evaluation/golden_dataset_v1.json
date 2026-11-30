@@ -1,0 +1,58 @@
+
+{
+  "dataset_name": "medisync_retrieval_golden_v1",
+  "relevance_scale": {
+    "0": "irrelevant",
+    "1": "partially_relevant",
+    "2": "strongly_relevant",
+    "3": "highly_relevant"
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "query": "Which rare genetic variant has been associated with increased Alzheimer's disease risk, and what is its proposed effect?",
+      "relevance": {
+        "1": 0,
+        "3": 0,
+        "4": 3,
+        "5": 0,
+        "6": 2
+      }
+    },
+    {
+      "id": "Q2",
+      "query": "What evidence supports amyloid-beta imbalance as an early initiating factor in Alzheimer's disease?",
+      "relevance": {"1": 2, "3": 2, "4": 0, "5": 3, "6": 2}
+    },
+    {
+      "id": "Q3",
+      "query": "Which genetic loci outside APOE have been identified as Alzheimer's disease susceptibility loci, and what biological role might they play?",
+      "relevance": {"1": 0, "3": 3, "4": 0, "5": 1, "6": 0}
+    },
+    {
+      "id": "Q4",
+      "query": "What roles does TREM2 play in microglial function and the progression of neurodegenerative diseases?",
+      "relevance": {"1": 0, "3": 0, "4": 2, "5": 0, "6": 3}
+    },
+    {
+      "id": "Q5",
+      "query": "How does APOE4 contribute to Alzheimer's disease pathology through its effect on amyloid-beta clearance?",
+      "relevance": {"1": 1, "3": 2, "4": 0, "5": 3, "6": 1}
+    },
+    {
+      "id": "Q6",
+      "query": "What evidence connects amyloid-beta pathology with tau abnormalities in Alzheimer's disease?",
+      "relevance": {"1": 2, "3": 1, "4": 0, "5": 3, "6": 2}
+    },
+    {
+      "id": "Q7",
+      "query": "What role does TREM2 play in the handling of amyloid-beta peptides by microglia?",
+      "relevance": {"1": 0, "3": 1, "4": 2, "5": 0, "6": 3}
+    },
+    {
+      "id": "Q8",
+      "query": "Besides APOE, what genetic factors in the provided literature are associated with Alzheimer's disease susceptibility?",
+      "relevance": {"1": 0, "3": 3, "4": 3, "5": 2, "6": 2}
+    }
+  ]
+}

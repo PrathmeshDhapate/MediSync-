@@ -17,7 +17,7 @@ if not api_key:
 
 client = genai.Client(api_key=api_key)
 
-def build_context(retrieved_chunks):
+def build_context(retrieved_chunks): # This is for the gemini model when we r sending
     context_parts = []
 
     for index, (chunk, title, rrf_score,semantic_distance) in enumerate(
@@ -55,7 +55,7 @@ def generate_answer(question: str, retrieved_chunks):
 
     return response.text
 
-def build_citation_metadata(retrieved_chunks):
+def build_citation_metadata(retrieved_chunks): #This is for the user in the frontend
     citations = []
 
     for index, (chunk, title, rrf_score,semantic_distance) in enumerate(

@@ -20,8 +20,9 @@ if TYPE_CHECKING:
 from app.database import Base
 
 class PaperChunk(Base):
-    __tablename__ = "paper_chunks"
+    __tablename__ = "paper_chunks" #The table name in the database is "paper_chunks"
 
+# This prevents us from adding the chunks twice in the database
     __table_args__ = (
         UniqueConstraint(
             "paper_id",
@@ -37,7 +38,7 @@ class PaperChunk(Base):
     )
 
     paper_id: Mapped[int] = mapped_column(
-            ForeignKey("papers.id", ondelete="CASCADE"),
+            ForeignKey("papers.id", ondelete="CASCADE"), #This one is for deletion in database
             nullable=False,
             index=True,
     )
@@ -73,5 +74,5 @@ class PaperChunk(Base):
 
     embedding: Mapped[list[float] | None] = mapped_column(
         Vector(768),
-        nullable=True,
+        nullable=True, #If by chance while creation the embedding generation fails we can keep it as null
     )

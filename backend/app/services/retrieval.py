@@ -1,3 +1,8 @@
+# The edited code here is from line 38 and we have basically tried websearch_ts_vector because
+# facing problems with generic keyword interrupting the keyword retrieval part.
+# We have to proceed by checking BM25 eligibility with BM25 extension with
+# Supabase and postgresql
+
 from sqlalchemy import select, func
 from pgvector.sqlalchemy import Vector
 
@@ -33,10 +38,17 @@ def retrieve_keyword_chunks(query: str, top_k: int = 3):
         PaperChunk.content,
     )
 
-    search_query = func.plainto_tsquery(
+    search_terms = query.split()
+
+    or_query = " OR ".join(search_terms)
+
+    search_query = func.websearch_to_tsquery(
         "english",
-        query,
+        or_query,
     )
+
+    print("OR query:", or_query)
+    print("SQL query:", search_query)
 
     rank = func.ts_rank_cd(
         search_vector,
@@ -58,6 +70,7 @@ def retrieve_keyword_chunks(query: str, top_k: int = 3):
             .limit(top_k)
         ).all()
 
+        print("Results inside function:", results)
         return results
 
 def reciprocal_rank_fusion(
