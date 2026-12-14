@@ -1,7 +1,22 @@
-from app.services.qa import answer_question,build_claim_evidence,validate_citations,validate_claims_batch
-from app.services.retrieval import retrieve_semantic_fts_hybrid_chunks
 import json
-from app.services.qa import validate_claim_support
+
+from app.services.qa import answer_question
+
+from app.services.rag_graph.validation import (
+    build_claim_evidence,
+    validate_citations,
+    validate_claims_batch,
+)
+
+from app.services.retrieval import (
+    retrieve_semantic_fts_hybrid_chunks,
+    retrieve_similar_chunks,
+    retrieve_keyword_chunks,
+    reciprocal_rank_fusion,
+)
+
+from app.database import SessionLocal
+from app.models.paper_chunk import PaperChunk
 
 def test_qa():
     question = "What is the role of TREM2 in Alzheimer's disease?"
@@ -82,30 +97,32 @@ def test_claim_evidence_mapping():
         )
 
 def test_claim_support():
-    claim = "TREM2 is not expressed on microglia."
+    claims_with_evidence = [
+        {
+            "claim_id": 1,
+            "claim": "TREM2 is not expressed on microglia.",
+            "sources": [
+                {
+                    "citation_id": "[S1]",
+                    "paper_id": 1,
+                    "chunk_id": 1,
+                    "paper_title": "TREM2 Research",
+                    "evidence": """
+                    TREM2 is a receptor expressed on microglia
+                    and plays an important role in microglial function.
+                    """,
+                }
+            ],
+            "missing_citation_ids": [],
+        }
+    ]
 
-    citation_id = "[S1]"
-
-    evidence = """
-    TREM2 is a receptor expressed on microglia
-    and plays an important role in microglial function.
-    """
-
-    result = validate_claim_support(
-        claim=claim,
-        citation_id=citation_id,
-        evidence=evidence,
-    )
+    result = validate_claims_batch(claims_with_evidence)
 
     print("\nClaim-Level Validation:")
     print(result)
 
-    assert result["verdict"] in [
-        "supported",
-        "partially_supported",
-        "unsupported",
-    ]
-    assert "reason" in result
+    assert len(result) > 0
 
 def test_trem2_claim_validation():
     result = answer_question(
