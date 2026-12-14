@@ -1,0 +1,519 @@
+[
+    {
+        "batch_number": 1,
+        "status": "success",
+        "entities": [
+            {
+                "name": "Alzheimer's disease",
+                "entity_type": "DISEASE",
+                "section_name": "Introduction"
+            },
+            {
+                "name": "AD",
+                "entity_type": "DISEASE",
+                "section_name": "Introduction"
+            },
+            {
+                "name": "brain",
+                "entity_type": "ANATOMICAL_STRUCTURE",
+                "section_name": "Introduction"
+            },
+            {
+                "name": "amyloids",
+                "entity_type": "PROTEIN",
+                "section_name": "Introduction"
+            },
+            {
+                "name": "systemic organs",
+                "entity_type": "ANATOMICAL_STRUCTURE",
+                "section_name": "Introduction"
+            },
+            {
+                "name": "amyloidogenic protein",
+                "entity_type": "PROTEIN",
+                "section_name": "Introduction"
+            },
+            {
+                "name": "Aβ",
+                "entity_type": "PROTEIN",
+                "section_name": "Introduction"
+            },
+            {
+                "name": "amyloid hypothesis",
+                "entity_type": "OTHER",
+                "section_name": "Introduction"
+            },
+            {
+                "name": "Aβ hypothesis",
+                "entity_type": "OTHER",
+                "section_name": "Introduction"
+            },
+            {
+                "name": "amyloid",
+                "entity_type": "PROTEIN",
+                "section_name": "Introduction"
+            },
+            {
+                "name": "AD pathogenesis",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Introduction"
+            }
+        ]
+    },
+    {
+        "batch_number": 2,
+        "status": "success",
+        "entities": [
+            {
+                "name": "AD",
+                "entity_type": "DISEASE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "APP",
+                "entity_type": "GENE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "presenilins 1 and 2",
+                "entity_type": "GENE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "APP proteolytic processing",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Aβ42",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Aβ43",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "peptides",
+                "entity_type": "CHEMICAL",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Aβ sequence",
+                "entity_type": "OTHER",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "self‐aggregation",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "presenilin genes",
+                "entity_type": "GENE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "γ‐secretase enzyme",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "presenilin",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "intramembrane proteolysis",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "endopeptidase cleavage",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "transmembrane/cytoplasmic interface",
+                "entity_type": "ANATOMICAL_STRUCTURE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "ε‐cleavage",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "carboxypeptidase cleavages",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "C‐terminal amino acids",
+                "entity_type": "CHEMICAL",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "intramembrane helix",
+                "entity_type": "ANATOMICAL_STRUCTURE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Aβ48/49",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Aβ49/50",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "presenilin mutations",
+                "entity_type": "GENE_VARIANT",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Aβ peptides",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Aβ42/Aβ40 ratio",
+                "entity_type": "PHENOTYPE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "γ‐Secretase",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "brain tissue",
+                "entity_type": "ANATOMICAL_STRUCTURE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "carboxypeptidase‐like activity",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "sporadic AD",
+                "entity_type": "DISEASE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Aβ40",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "neural phenotype",
+                "entity_type": "PHENOTYPE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "loss of presenilin function",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Aβ production",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "presenilin‐1 mutations",
+                "entity_type": "GENE_VARIANT",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Aβ",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "aspartyl endopeptidase",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "proteolytic cleavages",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Notch cleavage",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Notch",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Aβ42 and Aβ43 accumulation",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "memory syndrome",
+                "entity_type": "PHENOTYPE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "familial disease",
+                "entity_type": "DISEASE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "wild‐type presenilin",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "AD pathogenesis",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "amyloid hypothesis",
+                "entity_type": "OTHER",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "APP gene",
+                "entity_type": "GENE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "chromosome 21",
+                "entity_type": "ANATOMICAL_STRUCTURE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Down's syndrome",
+                "entity_type": "DISEASE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "Alzheimer neuropathology",
+                "entity_type": "DISEASE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "segmental microduplications",
+                "entity_type": "GENE_VARIANT",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "translocation Down's syndrome",
+                "entity_type": "DISEASE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "overexpression of wild‐type APP",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "APP missense mutation",
+                "entity_type": "GENE_VARIANT",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "A673T",
+                "entity_type": "GENE_VARIANT",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "APP cleavage",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "β‐secretase",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "mutant Aβ peptide",
+                "entity_type": "PROTEIN",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "A673T carriers",
+                "entity_type": "PHENOTYPE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "clinical AD",
+                "entity_type": "DISEASE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "age‐related cognitive decline",
+                "entity_type": "PHENOTYPE",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "plaque deposition",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "amyloid deposition",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "AD‐protective mutation",
+                "entity_type": "GENE_VARIANT",
+                "section_name": "New insights from AD genetics and APP homeostasis"
+            },
+            {
+                "name": "amyloid hypothesis",
+                "entity_type": "OTHER",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "β‐amyloid pathogenicity",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "APP",
+                "entity_type": "GENE",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "transgene expression",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "plaque deposition",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "tangle cytopathology",
+                "entity_type": "PHENOTYPE",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "neuronal death",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "FAD-mutant",
+                "entity_type": "GENE_VARIANT",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "MAPT",
+                "entity_type": "GENE",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "tau",
+                "entity_type": "PROTEIN",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "tau pathology",
+                "entity_type": "PHENOTYPE",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "tangle‐like changes",
+                "entity_type": "PHENOTYPE",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "Aβ accumulation",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "transgene overexpression",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "AD mutations",
+                "entity_type": "GENE_VARIANT",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "Aβ plaque accrual",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "human mutations",
+                "entity_type": "GENE_VARIANT",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "mouse APP",
+                "entity_type": "GENE",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "stem cell‐derived human neurons",
+                "entity_type": "ANATOMICAL_STRUCTURE",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "skin biopsies",
+                "entity_type": "ANATOMICAL_STRUCTURE",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "FAD",
+                "entity_type": "DISEASE",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "Aβ",
+                "entity_type": "PROTEIN",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "tau alteration",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "overexpression",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "tangle formation",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "human tau",
+                "entity_type": "PROTEIN",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "amyloid cascade",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            },
+            {
+                "name": "neurotoxicity",
+                "entity_type": "BIOLOGICAL_PROCESS",
+                "section_name": "Improved modeling of the amyloid hypothesis in rodent and cellular systems"
+            }
+        ]
+    }
+]
