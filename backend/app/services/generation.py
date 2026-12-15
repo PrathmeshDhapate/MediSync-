@@ -2,10 +2,12 @@ from google import genai
 from google.genai import types
 import os
 from pathlib import Path
+import json
 
 from dotenv import load_dotenv
 
 from app.prompts.answer_prompt import ANSWER_PROMPT
+from app.prompts.claim_validation_prompt import CLAIM_VALIDATION_PROMPT
 
 env_path = Path(__file__).resolve().parents[2] / ".env"
 load_dotenv(env_path)
@@ -37,6 +39,7 @@ Scientific Evidence:
 
     return "\n\n---\n\n".join(context_parts)
 
+
 def generate_answer(question: str, retrieved_chunks):
     context = build_context(retrieved_chunks)
 
@@ -46,14 +49,18 @@ def generate_answer(question: str, retrieved_chunks):
     )
 
     response = client.models.generate_content(
-        model="gemini-3.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
             temperature=0.2,
+            response_mime_type="application/json",
         ),
     )
 
-    return response.text
+    result = json.loads(response.text)
+
+    return result
+
 
 def build_citation_metadata(retrieved_chunks): #This is for the user in the frontend
     citations = []

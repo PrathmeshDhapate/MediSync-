@@ -1,30 +1,59 @@
+
 from sqlalchemy import select
 
 from app.database import SessionLocal
 from app.models import PaperChunk
-from app.services.embedding import generate_document_embedding
+from app.services.embedding import (
+    generate_document_embedding,
+    EMBEDDING_DIMENSIONS,
+)
+
+BATCH_LIMIT = 40
+
 
 def generate_embeddings():
     with SessionLocal() as db:
-        chunks = db.scalars(
-            select(PaperChunk).where(
-                PaperChunk.embedding.is_(None)
+        processed = 0
+
+        while processed < BATCH_LIMIT:
+            chunk = db.scalar(
+                select(PaperChunk)
+                .where(
+                    PaperChunk.parent_chunk_id.is_not(None),
+                    PaperChunk.embedding.is_(None),
+                )
+                .order_by(PaperChunk.id)
+                .limit(1)
             )
-        ).all()
 
-        print(f"Found {len(chunks)} chunks without embeddings.")
+            if chunk is None:
+                print("No more child chunks without embeddings.")
+                break
 
-        for chunk in chunks:
+            print(
+                f"[{processed + 1}/{BATCH_LIMIT}] "
+                f"Generating embedding for chunk {chunk.id}..."
+            )
+
             embedding = generate_document_embedding(
                 content=chunk.content,
             )
 
+            if len(embedding) != EMBEDDING_DIMENSIONS:
+                raise ValueError(
+                    f"Expected {EMBEDDING_DIMENSIONS} dimensions, "
+                    f"got {len(embedding)}."
+                )
+
             chunk.embedding = embedding
+            db.commit()
 
-            print(f"Generated embedding for chunk {chunk.id}")
+            processed += 1
 
-        db.commit()
-        print("Embedding generation completed!")
+            print(f"Saved embedding for chunk {chunk.id}.")
+
+        print(f"\nCompleted: {processed} embeddings generated.")
+
 
 if __name__ == "__main__":
     generate_embeddings()

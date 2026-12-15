@@ -1,3 +1,4 @@
+
 from datetime import datetime
 from pgvector.sqlalchemy import Vector
 
@@ -19,10 +20,10 @@ if TYPE_CHECKING:
 
 from app.database import Base
 
-class PaperChunk(Base):
-    __tablename__ = "paper_chunks" #The table name in the database is "paper_chunks"
 
-# This prevents us from adding the chunks twice in the database
+class PaperChunk(Base):
+    __tablename__ = "paper_chunks"
+
     __table_args__ = (
         UniqueConstraint(
             "paper_id",
@@ -32,47 +33,69 @@ class PaperChunk(Base):
     )
 
     id: Mapped[int] = mapped_column(
-            Integer,
-            primary_key=True,
-            index=True,
+        Integer,
+        primary_key=True,
+        index=True,
     )
 
     paper_id: Mapped[int] = mapped_column(
-            ForeignKey("papers.id", ondelete="CASCADE"), #This one is for deletion in database
-            nullable=False,
-            index=True,
+        ForeignKey("papers.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True,
+    )
+
+    # NEW: Connects a child chunk to its parent chunk
+    parent_chunk_id: Mapped[int | None] = mapped_column(
+        ForeignKey("paper_chunks.id", ondelete="CASCADE"),
+        nullable=True,
+        index=True,
     )
 
     chunk_index: Mapped[int] = mapped_column(
-            Integer,
-            nullable=False,
+        Integer,
+        nullable=False,
     )
 
     section_name: Mapped[str | None] = mapped_column(
-            String(100),
-            nullable=True,
+        String(500),
+        nullable=True,
     )
 
     content: Mapped[str] = mapped_column(
-            Text,
-            nullable=False,
+        Text,
+        nullable=False,
     )
 
     token_count: Mapped[int | None] = mapped_column(
-            Integer,
-            nullable=True,
+        Integer,
+        nullable=True,
     )
 
     created_at: Mapped[datetime] = mapped_column(
-            DateTime(timezone=True),
-            server_default=func.now(),
+        DateTime(timezone=True),
+        server_default=func.now(),
     )
 
     paper: Mapped["Paper"] = relationship(
         back_populates="chunks",
     )
 
+    # NEW: Access the parent of a child chunk
+    parent: Mapped["PaperChunk | None"] = relationship(
+        "PaperChunk",
+        remote_side="PaperChunk.id",
+        back_populates="children",
+    )
+
+    # NEW: Access all children belonging to a parent
+    children: Mapped[list["PaperChunk"]] = relationship(
+        "PaperChunk",
+        back_populates="parent",
+        cascade="all, delete-orphan",
+        passive_deletes=True,
+    )
+
     embedding: Mapped[list[float] | None] = mapped_column(
         Vector(768),
-        nullable=True, #If by chance while creation the embedding generation fails we can keep it as null
+        nullable=True,
     )
